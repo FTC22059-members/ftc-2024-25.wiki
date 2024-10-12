@@ -1,8 +1,8 @@
 ## What rule talks about the largest an expanded robot can be?
-
+R104
 
 ### What is the maximum sizes mentioned in this rule?
-
+42 by 20 in horizontal, there is no vertical limit.
 
 ## What section has the rules about the team number and alliance markings and position?
 
