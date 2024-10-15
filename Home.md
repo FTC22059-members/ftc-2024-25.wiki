@@ -1,5 +1,1 @@
-Welcome to the ftc-2024-25 wiki!
-
-Some pages on the wiki are
-* [[Helpful Links]]
-* [[Rule Clarifications]]
+Our wiki information has moved to our [Monday.com](https://overclockedftc.monday.com/) site
